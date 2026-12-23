@@ -1,0 +1,9 @@
+{
+  "geode": "5.8.2",
+  "gd": { "win": "2.2081", "android": "2.2081", "mac": "2.2081", "ios": "2.2081" },
+  "id": "player.cubedig",
+  "name": "CubeDig",
+  "version": "v1.0.0",
+  "developer": "Player",
+  "description": "Small dig-and-build sandbox inside GD"
+}
